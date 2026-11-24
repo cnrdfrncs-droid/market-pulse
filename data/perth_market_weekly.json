@@ -328,5 +328,15 @@
   "highestSale": "Scarborough – $2,060,000",
   "lowestSale": "Maylands – $460,000",
   "source": "https://reiwa.com.au/news/perth-weekly-market-snapshot-for-the-week-ending-15-november-2026/"
+ },
+ {
+  "week": "2026-11-22",
+  "sales": 610,
+  "forSale": 9884,
+  "forRent": 2554,
+  "leased": 645,
+  "highestSale": "Canning Vale – $2,000,000",
+  "lowestSale": "Wembley – $435,000",
+  "source": "https://reiwa.com.au/news/perth-weekly-market-snapshot-for-the-week-ending-22-november-2026/"
  }
 ]
