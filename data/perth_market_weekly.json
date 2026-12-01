@@ -338,5 +338,15 @@
   "highestSale": "Canning Vale – $2,000,000",
   "lowestSale": "Wembley – $435,000",
   "source": "https://reiwa.com.au/news/perth-weekly-market-snapshot-for-the-week-ending-22-november-2026/"
+ },
+ {
+  "week": "2026-11-29",
+  "sales": 577,
+  "forSale": 9886,
+  "forRent": 2654,
+  "leased": 606,
+  "highestSale": "Burns Beach – $1,550,000",
+  "lowestSale": "Wembley – $365,000",
+  "source": "https://reiwa.com.au/news/perth-weekly-market-snapshot-for-the-week-ending-29-november-2026/"
  }
 ]
