@@ -348,5 +348,15 @@
   "highestSale": "Burns Beach – $1,550,000",
   "lowestSale": "Wembley – $365,000",
   "source": "https://reiwa.com.au/news/perth-weekly-market-snapshot-for-the-week-ending-29-november-2026/"
+ },
+ {
+  "week": "2026-12-06",
+  "sales": 700,
+  "forSale": 9684,
+  "forRent": 2806,
+  "leased": 667,
+  "highestSale": "West Leederville – $2,825,000",
+  "lowestSale": "Northbridge – $485,000",
+  "source": "https://reiwa.com.au/news/perth-weekly-market-snapshot-for-the-week-ending-6-december-2026/"
  }
 ]
